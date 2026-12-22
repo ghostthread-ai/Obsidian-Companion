@@ -1,3 +1,5 @@
+<img src="Obsidian.png" width="96" height="96" alt="Obsidian Companion icon">
+
 # Obsidian Companion
 
 **Contour** is the first Wallpaper Engine wallpaper from Obsidian. Its clock, tracers and interactive lighting work on their own. Wallpaper Engine can also provide media information and audio visualization.
