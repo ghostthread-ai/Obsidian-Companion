@@ -5,7 +5,7 @@ Contour works in Wallpaper Engine by itself. This optional tray app adds CPU, GP
 ## Connect
 
 1. Extract the archive into a folder you want to keep. Run Obsidian.Companion.exe as your normal user. Only run builds from a source you trust.
-2. The Setup window opens on first launch. Choose Copy code. You can reopen Setup from the lime hexagon in the Windows notification area.
+2. The Setup window opens on first launch. Choose Copy code. You can reopen Setup from the Fracture hexagon in the Windows notification area.
 3. Select Contour in Wallpaper Engine. Paste the eight digits into Optional companion · Pairing code within two minutes. Keep Use Wallpaper Engine only switched off. Wait for the confirmation, then clear the field.
 4. Repeat with a fresh code on any screen that still needs pairing. A code works once. The wallpaper remembers the link in local browser storage where available.
 5. To start quietly at sign-in, tick Start quietly when I sign in to Windows. Choose your weather location and audio source whenever you like. Click Done to close Setup. Skip for now also closes the guide and keeps the companion running.
@@ -13,6 +13,10 @@ Contour works in Wallpaper Engine by itself. This optional tray app adds CPU, GP
 The Audio source menu selects Spotify only, Windows default output or a particular playback device. Audio levels are analyzed in memory. A fixed device that disappears stays selected. Use Refresh after reconnecting it.
 
 Startup is off by default. Change it anytime with Start when I sign in in the tray menu. It creates a shortcut in your Windows account’s Startup folder. Keep the extracted folder in place. If you move the app, run the new copy and enable startup again. Before uninstalling, switch off startup, choose Exit in the tray and remove the extracted files. To use the built-in media and audio listeners again, switch on Use Wallpaper Engine only.
+
+## Colour schemes
+
+Choose Ninja Lime, Electric Ice or Void Violet from the top of Settings or the tray menu under Colour scheme. Changes save immediately. Paired screens set to Follow companion update within a few seconds. In Wallpaper Engine you can override each screen with a preset or Custom seam colour. Unpaired displays use the custom colour in Follow mode.
 
 ## Compatibility
 
