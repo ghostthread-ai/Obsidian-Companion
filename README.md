@@ -6,7 +6,7 @@
 
 Add hardware readings, a local forecast and Spotify controls to your Wallpaper Engine desktop. Choose which audio output drives the visualizers, or sync a colour scheme across screens. Contour’s clock, tracers and built-in media features work on their own.
 
-[Contour on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861848564) · Steam may temporarily hide the listing during review.
+[Subscribe to Contour on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861848564)
 
 [Installation and privacy](SETUP.md) · [Display setup](DISPLAYS.md) · [Release notes](CHANGELOG.md) · [Support](https://github.com/ghostthread-ai/Obsidian-Companion/issues)
 
