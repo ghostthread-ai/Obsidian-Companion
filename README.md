@@ -2,20 +2,20 @@
 
 # Obsidian Companion
 
-**Windows 11 x64** · Portable · .NET runtime included · Optional for Contour
+**[↓ Download for Windows 11 x64](https://github.com/ghostthread-ai/Obsidian-Companion/releases)** · Portable · .NET runtime included · Optional for Contour
 
 Add hardware readings, a local forecast and Spotify controls to your Wallpaper Engine desktop. Choose which audio output drives the visualizers, or sync a colour scheme across screens. Contour’s clock, tracers and built-in media features work on their own.
 
 [Contour on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861848564) · Steam may temporarily hide the listing during review.
 
-[Releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases) · [Installation and privacy](SETUP.md) · [Display setup](DISPLAYS.md) · [Release notes](CHANGELOG.md) · [Support](https://github.com/ghostthread-ai/Obsidian-Companion/issues)
+[Installation and privacy](SETUP.md) · [Display setup](DISPLAYS.md) · [Release notes](CHANGELOG.md) · [Support](https://github.com/ghostthread-ai/Obsidian-Companion/issues)
 
 > [!WARNING]
 > **Unsigned preview.** Windows cannot verify the publisher. SmartScreen may warn or block the app. Keep security protections enabled. If unsure, skip the companion. [See the Windows warning, risks and privacy details](SETUP.md#windows-smartscreen).
 
 ## Get started
 
-1. Open [official releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases) and look for **Contour-Companion-win-x64.zip** under Assets. If no ZIP is listed, no public build is available. The “Source code” archives contain documentation only.
+1. Open [Releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases) and click **Download for Windows 11 x64 (ZIP)** in the release notes. The “Source code” archives contain documentation only.
 2. [Check the SHA-256 hash](SETUP.md#check-the-download). Discard the ZIP if the hash differs. Extract the whole archive into a folder you want to keep. Launch **Obsidian.Companion.exe** as a standard user.
 3. Follow the [pairing guide with screenshots](SETUP.md#connect). In **Setup**, select **Copy code**. Open Contour’s properties in Wallpaper Engine and paste the eight digits into **Optional companion · Pairing code** within two minutes. Leave **Use Wallpaper Engine only** off.
 4. After confirmation, clear the field. Repeat with a fresh code on any additional display that needs pairing. Startup is optional.
