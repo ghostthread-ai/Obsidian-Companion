@@ -1,23 +1,61 @@
-<img src="Obsidian.png" width="96" height="96" alt="Obsidian Companion icon">
+![Obsidian Companion for Contour](images/companion.png)
 
 # Obsidian Companion
 
-**Contour** is the first Wallpaper Engine wallpaper from Obsidian. Its clock, tracers and interactive lighting work on their own. Wallpaper Engine can also provide media information and audio visualization.
+**Windows 11 x64** · Portable · .NET runtime included · Optional for Contour
 
-The optional companion adds hardware readings, local weather, Spotify playback controls and audio source selection. It runs in the Windows notification area.
+Add hardware readings, a local forecast and Spotify controls to your Wallpaper Engine desktop. Choose which audio output drives the visualizers, or sync a colour scheme across screens. Contour’s clock, tracers and built-in media features work on their own.
 
-## Windows 11 · x64
+**Contour for Wallpaper Engine** · Workshop publication pending.
 
-**Preview in development.** The current preview is unsigned. No public build has been released yet.
+[Releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases) · [Installation and privacy](SETUP.md) · [Display setup](DISPLAYS.md) · [Release notes](CHANGELOG.md) · [Support](https://github.com/ghostthread-ai/Obsidian-Companion/issues)
 
-When available, download `Contour-Companion-win-x64.zip` from [Releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases). GitHub’s “Source code” archives contain documentation only.
+> [!WARNING]
+> **Unsigned preview.** Windows cannot verify the publisher. SmartScreen may warn or block the app. Keep security protections enabled. If unsure, skip the companion.
 
-Extract the entire ZIP into a permanent folder and open `Obsidian.Companion.exe`. The app includes its .NET runtime. Start at sign-in is optional.
+## Get started
 
-See the [setup guide](SETUP.md) for pairing, supported sensors, weather services, data storage and removal.
+1. Open [official releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases) and look for **Contour-Companion-win-x64.zip** under Assets. If no ZIP is listed, no public build is available. The “Source code” archives contain documentation only.
+2. [Check the SHA-256 hash](SETUP.md#check-the-download). Discard the ZIP if the hash differs. Extract the whole archive into a folder you want to keep. Launch **Obsidian.Companion.exe** as a standard user.
+3. In **Setup**, select **Copy code**. Open Contour’s properties in Wallpaper Engine and paste the eight digits into **Optional companion · Pairing code** within two minutes. Leave **Use Wallpaper Engine only** off.
+4. After confirmation, clear the field. Repeat with a fresh code on any additional display that needs pairing. Startup is optional.
 
-## Help and feedback
+| Pair a screen | Choose a forecast location |
+| --- | --- |
+| ![Setup before generating a pairing code](images/setup.png) | ![Weather settings in Electric Ice](images/settings-ice.png) |
 
-[Report an issue or suggest a feature](https://github.com/ghostthread-ai/Obsidian-Companion/issues). For troubleshooting, include your Windows version, companion version, display layout and steps to reproduce the problem.
+## On the desktop
 
-Issues are public. Keep pairing codes, bridge keys, app settings and personal details out of reports and screenshots.
+<img src="images/contour.gif" alt="Contour’s moving seam light and audio spectrum" width="192" align="right">
+
+**One download covers all displays.** Choose **Displays → Wallpaper per display** in Wallpaper Engine and apply Contour to one screen. Open **Monitor setup** in the companion to preview the panorama across landscape, portrait or stacked screens. **Apply to all screens** replaces each display’s wallpaper. [See automatic and manual setup](DISPLAYS.md).
+
+Want matching lighting with different widgets? Pair each display and choose **Sync via companion** in the wallpaper properties. [See the two- and three-screen instructions](DISPLAYS.md).
+
+<br clear="right">
+
+![Electric Ice with Spotify controls, the three-day forecast and hardware graphs expanded](images/electric-ice.png)
+
+Hover to expand and click the pin to keep a panel open. Choose text, graphs or both for hardware. Temperature and clock availability depend on your devices and sensors. [See compatibility](SETUP.md#compatibility).
+
+| Ninja Lime · compact | Void Violet · ultrawide |
+| --- | --- |
+| ![Ninja Lime with compact widgets](images/ninja-lime.png) | ![Void Violet across an ultrawide display](images/void-violet.png) |
+
+*Wallpaper previews use sample playback, weather, audio and sensor data.*
+
+![Monitor setup with equal-size displays at different resolutions](images/monitor-setup.png)
+
+## Updates and privacy
+
+Open **Updates** in the tray to see your version, check now or disable daily GitHub checks. Beta builds include beta updates. Downloads and installation are always manual. [How to update](SETUP.md#updates)
+
+Pair only trusted wallpapers. The companion uses a local connection for media, audio levels and hardware data. Weather and update checks use external services. [Data and storage](SETUP.md#data)
+
+## Troubleshooting
+
+- **No Setup window** — Select the Fracture hexagon in the Windows tray and choose **Setup**.
+- **Missing panels** — Check pairing, widget visibility on that display and the **Use Wallpaper Engine only** switch.
+- **Silent visualizer** — Check the selected playback device. For Spotify only, play audio on this PC.
+
+[Report an issue](https://github.com/ghostthread-ai/Obsidian-Companion/issues) with your Windows and companion versions, display layout and steps to reproduce. Issues are public. Keep pairing codes, bridge keys, app settings and personal details out of reports and screenshots.

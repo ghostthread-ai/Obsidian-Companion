@@ -2,4 +2,13 @@
 !/.gitignore
 !/README.md
 !/SETUP.md
+!/CHANGELOG.md
 !/Obsidian.png
+!/images/
+!/images/*.png
+!/images/contour.gif
+!/DISPLAYS.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.md
+!/images/monitor-setup.png

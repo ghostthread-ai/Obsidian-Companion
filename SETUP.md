@@ -1,6 +1,18 @@
 # Obsidian Companion · Windows 11 x64 preview
 
-Contour works in Wallpaper Engine by itself. This optional tray app adds CPU, GPU and memory readings, Spotify playback controls, source selection and local weather. The .NET runtime is included. This preview is unsigned.
+Contour works in Wallpaper Engine by itself. This optional tray app adds CPU, GPU and memory readings, Spotify playback controls, source selection and local weather. The .NET runtime is included.
+
+> **Unsigned Windows preview.** Windows cannot verify the publisher of `Obsidian.Companion.exe`. SmartScreen may warn or block the app. Keep Windows security protections enabled. If you are unsure, skip the companion and use Contour on its own.
+
+## Check the download
+
+Only use [official GitHub releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases). Before extracting the ZIP, open PowerShell in your download folder and run
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Contour-Companion-win-x64.zip
+```
+
+Compare the full hash with the SHA-256 value on that release page. If it differs, discard the ZIP. A match confirms the file matches the release. It does not verify the publisher or guarantee safety.
 
 ## Connect
 
@@ -14,6 +26,24 @@ The Audio source menu selects Spotify only, Windows default output or a particul
 
 Startup is off by default. Change it anytime with Start when I sign in in the tray menu. It creates a shortcut in your Windows account’s Startup folder. Keep the extracted folder in place. If you move the app, run the new copy and enable startup again. Before uninstalling, switch off startup, choose Exit in the tray and remove the extracted files. To use the built-in media and audio listeners again, switch on Use Wallpaper Engine only.
 
+## Multiple displays
+
+In Wallpaper Engine choose **Wallpaper per display**. Apply the updated Contour project to one screen. In the companion, open **Monitor setup** from Setup or the tray. Check the preview and select **Apply to all screens**. This changes every screen's wallpaper. If automatic detection fails, use **Choose project** to select Contour's project.json. Keep the project in its original folder.
+
+Windows positions handle staggered, stacked and rotated displays. For matching physical screens with different resolutions, try **Align equal-size screens**. If the order differs, click two tiles to swap them and apply again. After moving or rotating a monitor, use **Refresh** and reapply. **Restore on restart** remembers the layout locally. It only reapplies the crop when the companion and Wallpaper Engine are running with the same displays and Contour projects. Uncheck it to forget the saved plan. If Wallpaper Engine opens Safe Start, restore the previous wallpapers first. Allow about 12 seconds for the layout to return. A manual wallpaper reload may require reapplying the layout.
+
+For manual setup, apply the same Contour item to each display in Wallpaper Engine. Choose **Wallpaper per display**, then set **Display position** on each screen in physical left-to-right order. Turn on **Show screen setup guide** for a diagram.
+
+Pair each screen separately. For optional live sync, select **Share this screen’s settings** on one display under **Sync via companion**. Other displays can follow style alone or style and widgets. Select **Independent** to restore local values. Sharing uses the local companion and keeps the selected visual settings in memory for up to 30 seconds after the source stops sending. Display positions, pairing and pins stay local.
+
+## Updates
+
+Open **Updates** from the tray to see the installed version, select **Check now** or turn off **Check daily**. Automatic checks start after one minute and repeat about every 24 hours. If GitHub is unreachable the app retries later. GitHub receives a public release request with the app version and your IP address. This request includes no pairing code, hardware readings, audio, track or weather data.
+
+Beta builds follow newer betas and stable releases. Stable builds follow stable releases only. A new release triggers one tray notification. You can also find the link in **Updates** if Windows silences notifications. The app never downloads or installs an update automatically.
+
+To update, open the GitHub release and verify the new ZIP as described above. Choose **Exit Obsidian Companion** in the tray, extract the new files to the same folder and launch the app again. Your settings and wallpaper pairing stay in your Windows profile. Keep the path unchanged if you use startup.
+
 ## Colour schemes
 
 Choose Ninja Lime, Electric Ice or Void Violet from the top of Settings or the tray menu under Colour scheme. Changes save immediately. Paired screens set to Follow companion update within a few seconds. In Wallpaper Engine you can override each screen with a preset or Custom seam colour. Unpaired displays use the custom colour in Follow mode.
@@ -24,7 +54,7 @@ No third-party hardware monitor or extra driver is required for basic readings. 
 
 ## Data
 
-The companion listens on 127.0.0.1 port 47831. Pair only a wallpaper you trust. Paired pages can read hardware, weather and media data, access frequency levels and control Spotify. Never share your local app data or wallpaper browser storage. Settings and the private bridge key live in %LOCALAPPDATA%\ObsidianContour. Exit the app and remove bridge.key to invalidate existing links before starting it again.
+The companion listens on 127.0.0.1 port 47831. Pair only a wallpaper you trust. Paired pages can read hardware, weather and media data, access frequency levels and control Spotify. Never share your local app data or wallpaper browser storage. Restore on restart saves monitor names, screen positions, assignment order and local project paths on this PC. Switch it off to remove the saved layout. Settings and the private bridge key live in %LOCALAPPDATA%\ObsidianContour. Exit the app and remove bridge.key to invalidate existing links before starting it again.
 
 Town searches go to Open-Meteo. German postal code searches use Zippopotam.us first. Forecasts use the town coordinates and time zone. No town is configured initially. Weather by Open-Meteo (https://open-meteo.com/), location data by GeoNames (https://www.geonames.org/) and Zippopotam.us (https://api.zippopotam.us/). Attribution license https://creativecommons.org/licenses/by/4.0/
 
