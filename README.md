@@ -28,7 +28,7 @@ Add hardware readings, a local forecast and Spotify controls to your Wallpaper E
 
 <img src="images/contour.gif" alt="Contour’s moving seam light and audio spectrum" width="192" align="right">
 
-**One download covers all displays.** Choose **Displays → Wallpaper per display** in Wallpaper Engine and apply Contour to one screen. Open **Monitor setup** in the companion to preview the panorama across landscape, portrait or stacked screens. **Apply to all screens** replaces each display’s wallpaper. [See automatic and manual setup](DISPLAYS.md).
+**One download covers all displays.** Choose **Displays → Wallpaper per display** in Wallpaper Engine and apply Contour to one screen. Open **Monitor setup** in the companion to preview the panorama across landscape, portrait or stacked screens. **Apply to all screens** replaces each display’s wallpaper. [See screenshots for automatic and manual setup](DISPLAYS.md).
 
 Want matching lighting with different widgets? Pair each display and choose **Sync via companion** in the wallpaper properties. [See the two- and three-screen instructions](DISPLAYS.md).
 

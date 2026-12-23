@@ -49,6 +49,8 @@ Startup is off by default. Change it anytime with Start when I sign in in the tr
 
 ## Multiple displays
 
+[Follow the illustrated automatic and manual setup guide](DISPLAYS.md).
+
 In Wallpaper Engine choose **Wallpaper per display**. Apply the updated Contour project to one screen. In the companion, open **Monitor setup** from Setup or the tray. Check the preview and select **Apply to all screens**. This changes every screen's wallpaper. If automatic detection fails, use **Choose project** to select Contour's project.json. Keep the project in its original folder.
 
 Windows positions handle staggered, stacked and rotated displays. For matching physical screens with different resolutions, try **Align equal-size screens**. If the order differs, click two tiles to swap them and apply again. After moving or rotating a monitor, use **Refresh** and reapply. **Restore on restart** remembers the layout locally. It only reapplies the crop when the companion and Wallpaper Engine are running with the same displays and Contour projects. Uncheck it to forget the saved plan. If Wallpaper Engine opens Safe Start, restore the previous wallpapers first. Allow about 12 seconds for the layout to return. A manual wallpaper reload may require reapplying the layout.
