@@ -2,7 +2,7 @@
 
 [Published downloads](https://github.com/ghostthread-ai/Obsidian-Companion/releases) · [Setup and updates](SETUP.md)
 
-## v0.1.0-beta.1 · Unreleased
+## v0.1.0-beta.1 · 2026-12-23
 
 First Windows 11 x64 portable preview for Contour.
 
