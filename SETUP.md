@@ -16,11 +16,32 @@ Compare the full hash with the SHA-256 value on that release page. If it differs
 
 ## Connect
 
-1. Extract the archive into a folder you want to keep. Run Obsidian.Companion.exe as your normal user. Only run builds from a source you trust.
-2. The Setup window opens on first launch. Choose Copy code. You can reopen Setup from the Fracture hexagon in the Windows notification area.
-3. Select Contour in Wallpaper Engine. Paste the eight digits into Optional companion · Pairing code within two minutes. Keep Use Wallpaper Engine only switched off. Wait for the confirmation, then clear the field.
-4. Repeat with a fresh code on any screen that still needs pairing. A code works once. The wallpaper remembers the link in local browser storage where available.
-5. To start quietly at sign-in, tick Start quietly when I sign in to Windows. Choose your weather location and audio source whenever you like. Click Done to close Setup. Skip for now also closes the guide and keeps the companion running.
+Extract the ZIP into a folder you want to keep. Open Wallpaper Engine, choose the display you want to pair and select **Obsidian · Contour** under **Installed**.
+
+### 1. Copy the code in Obsidian Companion
+
+Run **Obsidian.Companion.exe** as your normal Windows user. In **Connect Contour**, click **Copy code**. The eight digits are now on your clipboard. If the companion is already running, click its hexagon in the Windows notification area and choose **Setup**.
+
+<img src="images/setup.png" width="520" alt="Obsidian Companion Setup. The lime Copy code button is to the right of Ready to pair.">
+
+### 2. Open the pairing section in Wallpaper Engine
+
+In the settings panel on the **right** of Wallpaper Engine, scroll past **Colour scheme** and click the arrow beside **Companion · pairing**.
+
+### 3. Paste within two minutes
+
+Leave **Use Wallpaper Engine only** unchecked. Click the empty box beside **Optional companion · Pairing code** and press **Ctrl+V**. If the box is missing, uncheck **Use Wallpaper Engine only** to reveal it.
+
+| 2 · Expand this section | 3 · Paste in the highlighted box |
+| --- | --- |
+| <img src="images/pair-group.png" width="315" alt="Collapsed Companion · pairing section below the colour settings. Click its right arrow."> | <img src="images/pair-input.png" width="315" alt="Expanded pairing section with Use Wallpaper Engine only unchecked and the empty pairing field highlighted."> |
+
+### 4. Check the connection
+
+Wait for **Companion connected** on the wallpaper or **Contour connected** in Setup. Then clear the pairing field, click **OK** in Wallpaper Engine and **Done** in Setup. The companion stays in the tray.
+
+**Expired code or another display?** Clear the old field first. Copy a fresh code in Setup and repeat on the screen that needs pairing. Each code works once. Keep it private. Contour remembers the connection when local browser storage is available.
+
 
 The Audio source menu selects Spotify only, Windows default output or a particular playback device. Audio levels are analyzed in memory. A fixed device that disappears stays selected. Use Refresh after reconnecting it.
 

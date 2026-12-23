@@ -17,7 +17,7 @@ Add hardware readings, a local forecast and Spotify controls to your Wallpaper E
 
 1. Open [official releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases) and look for **Contour-Companion-win-x64.zip** under Assets. If no ZIP is listed, no public build is available. The “Source code” archives contain documentation only.
 2. [Check the SHA-256 hash](SETUP.md#check-the-download). Discard the ZIP if the hash differs. Extract the whole archive into a folder you want to keep. Launch **Obsidian.Companion.exe** as a standard user.
-3. In **Setup**, select **Copy code**. Open Contour’s properties in Wallpaper Engine and paste the eight digits into **Optional companion · Pairing code** within two minutes. Leave **Use Wallpaper Engine only** off.
+3. Follow the [pairing guide with screenshots](SETUP.md#connect). In **Setup**, select **Copy code**. Open Contour’s properties in Wallpaper Engine and paste the eight digits into **Optional companion · Pairing code** within two minutes. Leave **Use Wallpaper Engine only** off.
 4. After confirmation, clear the field. Repeat with a fresh code on any additional display that needs pairing. Startup is optional.
 
 | Pair a screen | Choose a forecast location |
