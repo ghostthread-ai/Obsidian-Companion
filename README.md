@@ -11,7 +11,7 @@ Add hardware readings, a local forecast and Spotify controls to your Wallpaper E
 [Releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases) · [Installation and privacy](SETUP.md) · [Display setup](DISPLAYS.md) · [Release notes](CHANGELOG.md) · [Support](https://github.com/ghostthread-ai/Obsidian-Companion/issues)
 
 > [!WARNING]
-> **Unsigned preview.** Windows cannot verify the publisher. SmartScreen may warn or block the app. Keep security protections enabled. If unsure, skip the companion.
+> **Unsigned preview.** Windows cannot verify the publisher. SmartScreen may warn or block the app. Keep security protections enabled. If unsure, skip the companion. [See the Windows warning, risks and privacy details](SETUP.md#windows-smartscreen).
 
 ## Get started
 

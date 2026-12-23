@@ -6,6 +6,8 @@ Contour works in Wallpaper Engine by itself. This optional tray app adds CPU, GP
 
 ## Check the download
 
+[See the illustrated Windows warning guide](#windows-smartscreen).
+
 Only use [official GitHub releases](https://github.com/ghostthread-ai/Obsidian-Companion/releases). Before extracting the ZIP, open PowerShell in your download folder and run
 
 ```powershell
@@ -14,13 +16,32 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Contour-Companion-win-x64.zip
 
 Compare the full hash with the SHA-256 value on that release page. If it differs, discard the ZIP. A match confirms the file matches the release. It does not verify the publisher or guarantee safety.
 
+## Windows SmartScreen
+
+**Why the warning appears.** We distribute this preview without a code-signing certificate. Windows cannot verify who published it, and a new build may have little download history. A reputation warning alone doesn't establish whether a file is safe. Running a malicious copy could expose or change files your account can access.
+
+**What we ship.** The companion is an optional portable tray app. We include no ads, bundled offers or usage analytics. It runs under your Windows account and starts at sign-in only if you opt in. Audio analysis stays in memory. Trusted paired wallpapers can read hardware and media data and control Spotify. Update checks contact GitHub. Weather searches and forecasts share location details with Open-Meteo and, for German postcode searches, Zippopotam.us. [Read about data and storage](#data).
+
+**Before opening the app**, check the ZIP against the official release above. Extract the entire archive and open `Obsidian.Companion.exe` as a standard user. If Windows shows an unrecognized-app warning, review it carefully. These illustrations show one common layout. Wording and available buttons vary.
+
+| 1 · Review the warning | 2 · Check the details |
+|---|---|
+| <img src="images/smartscreen-1.png" width="420" alt="SmartScreen illustration with More info highlighted below Windows protected your PC."> | <img src="images/smartscreen-2.png" width="420" alt="Expanded illustration showing Obsidian.Companion.exe, Unknown publisher and both launch choices."> |
+| Select **More info** to inspect the file details. | Expect **Obsidian.Companion.exe** and **Unknown publisher**. Anyone can copy a filename. |
+
+**Your choice.** Only choose **Run anyway** if Windows offers it, the official ZIP hash matches, you trust the release and you accept the risk. Otherwise choose **Don’t run**. Contour works without the companion.
+
+**Stop** if antivirus reports a threat, the file differs, administrator access is requested or Windows blocks the app. Keep security protections enabled. If unsure, [report the issue](https://github.com/ghostthread-ai/Obsidian-Companion/issues) without sharing pairing codes or private data.
+
+Microsoft explains [SmartScreen reputation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation) and [Smart App Control](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions).
+
 ## Connect
 
 Extract the ZIP into a folder you want to keep. Open Wallpaper Engine, choose the display you want to pair and select **Obsidian · Contour** under **Installed**.
 
 ### 1. Copy the code in Obsidian Companion
 
-Run **Obsidian.Companion.exe** as your normal Windows user. In **Connect Contour**, click **Copy code**. The eight digits are now on your clipboard. If the companion is already running, click its hexagon in the Windows notification area and choose **Setup**.
+If the companion is closed, open **Obsidian.Companion.exe** as your normal Windows user. In **Connect Contour**, click **Copy code**. The eight digits are now on your clipboard. If the companion is already running, click its hexagon in the Windows notification area and choose **Setup**.
 
 <img src="images/setup.png" width="520" alt="Obsidian Companion Setup. The lime Copy code button is to the right of Ready to pair.">
 
