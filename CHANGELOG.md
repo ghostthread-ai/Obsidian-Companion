@@ -2,6 +2,12 @@
 
 [Published downloads](https://github.com/ghostthread-ai/Obsidian-Companion/releases) · [Setup and updates](SETUP.md)
 
+## v0.1.0-beta.2
+
+- Read CPU package temperature from a local LibreHardwareMonitor web server without recording sensor logs. [Setup and network precautions](SETUP.md#optional-cpu-temperature).
+- Choose an existing LibreHardwareMonitor or iCUE CPU Package log and see connection diagnostics in the tray menu.
+- Use the updated Contour wallpaper for individual Spectrum settings, 12- or 24-hour time, an optional compact date and smoother pointer lighting.
+
 ## v0.1.0-beta.1 · 2026-12-23
 
 First Windows 11 x64 portable preview for Contour.

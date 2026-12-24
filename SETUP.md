@@ -94,7 +94,36 @@ Choose Ninja Lime, Electric Ice or Void Violet from the top of Settings or the t
 
 ## Compatibility
 
-No third-party hardware monitor or extra driver is required for basic readings. CPU clock is an estimate. CPU temperature is optional and appears when an existing LibreHardwareMonitor WMI provider exposes CPU Package. NVIDIA device 0 can supply load, clock and temperature through NVML. Other configurations use the busiest available Windows GPU engine for load. On hybrid systems that can be a different adapter. Missing sensors display a dash or utilization. No sensor logs are created or managed.
+No third-party hardware monitor or extra driver is required for basic readings. CPU clock is an estimate. NVIDIA device 0 can supply load, clock and temperature through NVML. Other configurations use the busiest available Windows GPU engine for load. On hybrid systems that can be a different adapter. Missing sensors display a dash or utilization.
+
+### Optional CPU temperature
+
+**No extra software required for CPU load and estimated clock speed.** When a package sensor is unavailable, Contour keeps showing utilization. Automatic mode also checks for a compatible LibreHardwareMonitor WMI provider. [Recent versions removed that provider](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/2143).
+
+#### Live temperature without CSV logging
+
+This option requires [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases) running on the same PC. First confirm that it shows a live **CPU Package**, **Tctl/Tdie** or **CPU Die (average)** temperature. If that field is empty, the companion cannot supply it. Leave **Options → Log Sensors** unchecked.
+
+1. With **Run** off, open **Options → Remote Web Server → Interface / Port**. Note the port, usually `8085`. Use `127.0.0.1` if offered.
+2. **Check network access before starting the server.** Some versions offer only a network adapter or `0.0.0.0` (all interfaces). The latter can expose hardware details and controls to other devices. A single adapter address will not work with Contour's local-only connection. Never force an unsupported address in a configuration file. [LibreHardwareMonitor 0.9.6 can fall back to all interfaces](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/blob/v0.9.6/LibreHardwareMonitor/Utilities/HttpServer.cs).
+3. Only use all interfaces if the PC blocks external inbound TCP connections to that port on **Domain, Private and Public** networks. Check **Windows Defender Firewall with Advanced Security → Inbound Rules** for an enabled block rule covering that local TCP port on all profiles. Keep the firewall enabled. Do not allow network access or forward the port. If you cannot verify the restriction, leave **Run** off and use Automatic. [Windows firewall guidance](https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/rules)
+4. Under **Remote Web Server → Authentication**, use dedicated credentials if available. Never reuse a Windows or other account password. The server uses plain HTTP. Authentication alone does not isolate the server. Enable **Remote Web Server → Run** once network access is restricted.
+5. Open the **Obsidian tray icon → CPU temperature → LibreHardwareMonitor web server…**. Enter the matching port and, if enabled, your sensor credentials. Choose **Test connection**. Compare the result in °C with LibreHardwareMonitor, then choose **Save source**. Cancel leaves the previous source active.
+6. Keep LibreHardwareMonitor running. Contour requests `/data.json` only from `127.0.0.1`, extracts the CPU temperature and saves no sensor history. The port is remembered. Credentials stay in memory and need to be re-entered after restarting the companion.
+
+**To disconnect**, choose **CPU temperature → Automatic · WMI** and turn off **Remote Web Server → Run** in LibreHardwareMonitor. Switching sources stops Contour's requests but cannot stop another app's server.
+
+**Troubleshooting** — Check Run, port and authentication if the test fails. Port 47831 belongs to the companion. If the server responds but no CPU is found, check the original sensor name, temperature unit and live value. A missing or unreachable sensor leaves utilization available.
+
+#### Existing sensor logs
+
+Use **Choose local sensor log folder** only if you already record LibreHardwareMonitor CSVs or an iCUE log with just **CPU Package** in Celsius. Use a 1–10 second interval. Contour reads the latest complete sample, ignores readings older than 20 seconds and retries WMI if a log goes stale. All-sensor logs can grow large. Manage logging and retention in the sensor app. **Automatic** clears the selected source.
+
+### Controls per display
+
+Under **Clock and weekday**, enable **Use 12-hour clock (AM/PM)** or leave it off for 24-hour time. **Compact layout** has a separate date switch.
+
+On a display following another screen, open **Spectrum · bars** and enable **Set bars independently on this screen**. Adjust visibility, position, size, sensitivity and intensity locally. The master audio controls still follow the source. Switch the override off to resume sharing.
 
 ## Data
 
